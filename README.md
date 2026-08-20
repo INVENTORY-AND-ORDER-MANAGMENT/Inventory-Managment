@@ -234,14 +234,6 @@ dotnet ef migrations add MigrationName --startup-project ../InventoryManagement
 
 Pull requests are welcome. For major changes, please open an issue first.
 
-## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Author
 
-**Doutimiwei Ebenezer**
-
-- GitHub: [@Karinateii](https://github.com/Karinateii)
-- LinkedIn: [Ebenezer Doutimiwei](https://www.linkedin.com/in/ebenezer-doutimiwei-b929a6208/)
-- Email: karinateidoutimiwei@gmail.com
