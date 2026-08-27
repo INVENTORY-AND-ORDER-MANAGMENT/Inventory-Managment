@@ -1,8 +1,6 @@
-# Laboratory Inventory Management System
-# LIMS 
 
 
-# Laboratory Inventory Management System
+# Inventory Management System
 
 Web application for managing laboratory supplies, suppliers, and purchase orders. Built with ASP.NET Core MVC and Entity Framework Core.
 
@@ -118,7 +116,7 @@ InventoryManagement/
 
 ## Core Entities
 
-- **LabSupply** — name, quantity on hand, reorder point, image, linked supplier
+- **ItemSupply** — name, quantity on hand, reorder point, image, linked supplier
 
 - **Supplier** — name, contact person, contact email
 
